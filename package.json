@@ -1,0 +1,20 @@
+{
+  "name": "personal-researcher",
+  "version": "0.1.0",
+  "description": "A personal research assistant that lives in iMessage",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env --import=tsx/esm src/main.ts",
+    "mock": "node --env-file=.env --import=tsx/esm src/mock.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@photon-ai/imessage-kit": "^2.1.2",
+    "better-sqlite3": "^12.5.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
